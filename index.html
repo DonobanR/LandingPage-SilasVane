@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SILAS VANE — El Misterio de la Mansión</title>
+    <meta name="description" content="Un juego de investigación en 2.5D para el navegador: entra con una linterna a la Mansión Flieder y demuestra con pruebas que la «magia» es solo una fachada.">
+    <meta property="og:title" content="SILAS VANE — El Misterio de la Mansión">
+    <meta property="og:description" content="Primera regla del método: todo deja rastro. Segunda regla: los fantasmas no existen.">
+    <meta property="og:image" content="img/menu.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <header class="barra" id="barra">
+        <a class="marca" href="#inicio">SILAS VANE</a>
+        <nav class="enlaces" aria-label="Secciones">
+            <a href="#historia">Historia</a>
+            <a href="#metodo">Cómo se juega</a>
+            <a href="#habitaciones">Habitaciones</a>
+            <a href="#personajes">Personajes</a>
+            <a href="#galeria">Galería</a>
+            <a href="#ficha">Ficha</a>
+        </nav>
+        <a class="boton boton-chico" href="https://2026b-sof-jueg-gr3.github.io/ramon-donoban-jueg-gr3/">Jugar</a>
+    </header>
+
+    <main>
+        <!-- PORTADA: la mansión bajo la tormenta. El puntero es la linterna y descubre las huellas que la oscuridad esconde. -->
+        <section class="portada" id="inicio" aria-label="Portada">
+            <div class="portada-fondo" aria-hidden="true"></div>
+            <div class="lluvia" aria-hidden="true"></div>
+            <div class="rastros" aria-hidden="true">
+                <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+                    <defs>
+                        <g id="huella"><path d="M0 -16 C7 -16 9 -8 8 0 C7 7 5 10 0 10 C-5 10 -7 7 -8 0 C-9 -8 -7 -16 0 -16 Z"/><rect x="-6" y="14" width="12" height="9" rx="4"/></g>
+                    </defs>
+                    <g class="huellas">
+                        <use href="#huella" transform="translate(180 760) rotate(68)"/><use href="#huella" transform="translate(255 720) rotate(58)"/>
+                        <use href="#huella" transform="translate(330 712) rotate(70)"/><use href="#huella" transform="translate(410 668) rotate(60)"/>
+                        <use href="#huella" transform="translate(488 660) rotate(72)"/><use href="#huella" transform="translate(566 616) rotate(62)"/>
+                        <use href="#huella" transform="translate(646 610) rotate(74)"/><use href="#huella" transform="translate(724 566) rotate(64)"/>
+                        <use href="#huella" transform="translate(806 562) rotate(80)"/><use href="#huella" transform="translate(884 526) rotate(70)"/>
+                        <use href="#huella" transform="translate(968 528) rotate(86)"/><use href="#huella" transform="translate(1046 498) rotate(76)"/>
+                        <use href="#huella" transform="translate(1130 504) rotate(92)"/><use href="#huella" transform="translate(1206 476) rotate(82)"/>
+                    </g>
+                    <text x="1230" y="440" class="nota-rastro">talla 44</text>
+                    <text x="230" y="820" class="nota-rastro">los fantasmas no usan botas</text>
+                </svg>
+            </div>
+            <div class="linterna" aria-hidden="true"></div>
+
+            <div class="portada-texto">
+                <p class="etiqueta"><span>Investigación 2.5D</span> Se juega en el navegador</p>
+                <h1>SILAS VANE</h1>
+                <p class="subtitulo">El Misterio de la Mansión</p>
+                <blockquote class="lema">«Primera regla del método: todo deja rastro.<br>Segunda regla: los fantasmas no existen.»</blockquote>
+                <div class="acciones">
+                    <a class="boton" href="https://2026b-sof-jueg-gr3.github.io/ramon-donoban-jueg-gr3/">Comenzar la investigación</a>
+                    <a class="boton boton-hueco" href="#historia">Conocer el caso</a>
+                </div>
+                <p class="pista-linterna">Mueve el puntero: es tu linterna.</p>
+            </div>
+            <a class="bajar" href="#historia" aria-label="Bajar a la historia"></a>
+        </section>
+
+        <!-- HISTORIA -->
+        <section class="seccion historia" id="historia" style="--fondo: url('img/mansion.jpg')">
+            <div class="historia-texto">
+                <p class="antetitulo">El caso</p>
+                <h2>Una mansión abandonada.<br>Sombras que mueven los objetos.</h2>
+                <p>La <strong>Mansión Flieder</strong> lleva años abandonada y dicen que sombras malditas mueven los objetos. El inspector
+                    <strong>Silas Vane</strong> entra bajo la tormenta, habitación por habitación, a demostrar con pruebas físicas que la «magia»
+                    es solo una fachada.</p>
+                <p>Cortinas que caminan, una cocina con fantasma, un candado nuevo en una puerta vieja, juguetes que se mueven solos y una
+                    silueta en la ventana. Cada habitación esconde un truco; cada truco, a alguien que lo maneja.</p>
+                <p class="cita">«Los fantasmas no suelen necesitar sartenes.»</p>
+            </div>
+            <figure class="historia-retrato">
+                <img src="img/silas-pensativo.png" alt="Retrato del inspector Silas Vane, pensativo" width="360" height="480" loading="lazy">
+            </figure>
+        </section>
+
+        <!-- CÓMO SE JUEGA: los cuatro pilares -->
+        <section class="seccion metodo" id="metodo" style="--fondo: url('img/fondo-nivel1.jpg')">
+            <p class="antetitulo centrado">El método del inspector</p>
+            <h2 class="centrado">Alumbrar, anotar, deducir</h2>
+            <p class="intro centrado">No hay combates ni sustos fáciles: hay una linterna, una libreta y la cabeza fría.</p>
+
+            <div class="pilares">
+                <article class="pilar">
+                    <img src="img/nivel1-linterna.jpg" alt="El inspector alumbra el suelo del pasillo y aparece una marca de polvo removido" loading="lazy">
+                    <div>
+                        <span class="numero">I</span>
+                        <h3>La linterna lo es todo</h3>
+                        <p>Muchas cosas solo existen cuando la luz las toca: polvo removido, marcas de arrastre, hilos casi invisibles. Apuntas
+                            con el ratón y la habitación se revela poco a poco.</p>
+                    </div>
+                </article>
+                <article class="pilar">
+                    <img src="img/libreta-nivel6.jpg" alt="La libreta del inspector con las pistas de cada habitación" loading="lazy">
+                    <div>
+                        <span class="numero">II</span>
+                        <h3>Todo queda en la libreta</h3>
+                        <p>Cada huella, recibo o carta que encuentras se anota. Lo que descubres en una habitación vuelve a importar más adelante:
+                            al final, el expediente reúne toda la mansión.</p>
+                    </div>
+                </article>
+                <article class="pilar">
+                    <img src="img/conclusion-nivel4.jpg" alt="La deducción: ¿cómo se mueven los juguetes? Con tres conclusiones para elegir" loading="lazy">
+                    <div>
+                        <span class="numero">III</span>
+                        <h3>Una pregunta, una respuesta</h3>
+                        <p>Para cerrar una habitación eliges la conclusión y la respaldas con las pruebas exactas. Equivocarse no tiene castigo:
+                            vuelves a la misma pregunta y lo intentas otra vez.</p>
+                    </div>
+                </article>
+                <article class="pilar">
+                    <img src="img/nivel1-intro.jpg" alt="Silas Vane habla en la caja de texto al empezar el pasillo" loading="lazy">
+                    <div>
+                        <span class="numero">IV</span>
+                        <h3>Una novela visual que se camina</h3>
+                        <p>Los momentos clave se cuentan como en una novela visual, con el retrato del inspector y sus seis expresiones. Y si
+                            te quedas atascado, la habitación te da una pista sin palabras.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- LAS SEIS HABITACIONES -->
+        <section class="seccion habitaciones" id="habitaciones" style="--fondo: url('img/fondo-nivel2.jpg')">
+            <p class="antetitulo centrado">Seis habitaciones, un solo caso</p>
+            <h2 class="centrado">Cada puerta, un truco distinto</h2>
+            <p class="intro centrado">Resolver una habitación desbloquea la siguiente.</p>
+
+            <ol class="cuartos">
+                <li class="cuarto">
+                    <img src="img/cuarto-nivel1.jpg" alt="El Pasillo Oscuro" loading="lazy">
+                    <div class="cuarto-texto">
+                        <span class="cuarto-num">01 · Observar</span>
+                        <h3>El Pasillo Oscuro</h3>
+                        <p>Marcas en el suelo, cajas fuera de sitio y unas cortinas que parecen «caminar».</p>
+                    </div>
+                </li>
+                <li class="cuarto">
+                    <img src="img/cuarto-nivel2.jpg" alt="El Fantasma de la Cocina" loading="lazy">
+                    <div class="cuarto-texto">
+                        <span class="cuarto-num">02 · Mecanismos</span>
+                        <h3>El Fantasma de la Cocina</h3>
+                        <p>Golpes metálicos y velas que se apagan solas.</p>
+                    </div>
+                </li>
+                <li class="cuarto">
+                    <img src="img/cuarto-nivel3.jpg" alt="La Puerta con Candado" loading="lazy">
+                    <div class="cuarto-texto">
+                        <span class="cuarto-num">03 · Seguir el rastro</span>
+                        <h3>La Puerta con Candado</h3>
+                        <p>Lo que el polvo cuenta bajo la linterna, y una puerta que abrir.</p>
+                    </div>
+                </li>
+                <li class="cuarto">
+                    <img src="img/cuarto-nivel4.jpg" alt="El Cuarto de los Juguetes" loading="lazy">
+                    <div class="cuarto-texto">
+                        <span class="cuarto-num">04 · Experimentar</span>
+                        <h3>El Cuarto de los Juguetes</h3>
+                        <p>Juguetes que se mueven solos e hilos casi invisibles.</p>
+                    </div>
+                </li>
+                <li class="cuarto">
+                    <img src="img/cuarto-nivel5.jpg" alt="La Sombra en la Ventana" loading="lazy">
+                    <div class="cuarto-texto">
+                        <span class="cuarto-num">05 · Persecución</span>
+                        <h3>La Sombra en la Ventana</h3>
+                        <p>En tiempo real: alguien quema papeles y quiere escapar.</p>
+                    </div>
+                </li>
+                <li class="cuarto">
+                    <img src="img/cuarto-nivel6.jpg" alt="La Verdad Revelada" loading="lazy">
+                    <div class="cuarto-texto">
+                        <span class="cuarto-num">06 · Reconstruir</span>
+                        <h3>La Verdad Revelada</h3>
+                        <p>El expediente de toda la mansión y la deducción final.</p>
+                    </div>
+                </li>
+            </ol>
+        </section>
+
+        <!-- PERSONAJES -->
+        <section class="seccion personajes" id="personajes" style="--fondo: url('img/fondo-nivel5.jpg')">
+            <p class="antetitulo centrado">Quién es quién</p>
+            <h2 class="centrado">Personajes</h2>
+
+            <div class="fichas">
+                <article class="ficha-personaje silas">
+                    <div class="retrato-cambiante">
+                        <img id="retrato-silas" src="img/silas-neutral.png" alt="Silas Vane, expresión neutral" width="360" height="480">
+                    </div>
+                    <div class="ficha-texto">
+                        <h3>Silas Vane</h3>
+                        <p class="papel">El inspector</p>
+                        <p class="frase">«Hasta ahora solo tenía rastros. Esta vez, el rastro tiene piernas.»</p>
+                        <p>Metódico, irónico y alérgico a lo sobrenatural. No cree en fantasmas: cree en huellas, poleas y recibos.</p>
+                        <div class="expresiones" role="group" aria-label="Expresiones del inspector">
+                            <button type="button" data-expresion="neutral" aria-pressed="true">Neutral</button>
+                            <button type="button" data-expresion="pensativo">Pensativo</button>
+                            <button type="button" data-expresion="sonrisa_ironica">Irónico</button>
+                            <button type="button" data-expresion="sorprendido">Sorprendido</button>
+                            <button type="button" data-expresion="serio">Serio</button>
+                            <button type="button" data-expresion="satisfecho">Satisfecho</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="ficha-personaje complice">
+                    <div class="retrato-sombra">
+                        <img src="img/complice.png" alt="El cómplice, caído en el suelo y asustado" loading="lazy">
+                    </div>
+                    <div class="ficha-texto">
+                        <h3>La sombra</h3>
+                        <p class="papel">¿Quién se mueve en la mansión?</p>
+                        <p class="frase">«Una silueta cruzó la ventana. Esta vez no voy a dejar que escape.»</p>
+                        <p>Alguien quiere asustar a los intrusos a propósito. Cruza ventanas, quema papeles y conoce la casa mejor que nadie…
+                            pero toda sombra deja huellas.</p>
+                    </div>
+                </article>
+
+                <article class="ficha-personaje incognita">
+                    <div class="letra-v" aria-hidden="true">V</div>
+                    <div class="ficha-texto">
+                        <h3>¿Y la «V»?</h3>
+                        <p class="papel">Una sola letra</p>
+                        <p>Un recibo de ferretería firmado con una inicial. Poleas, cuerda de piano y un fuelle. Alguien pagó por los fantasmas
+                            de la mansión.</p>
+                        <p class="frase">«Aquí termina la mentira.»</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- GALERÍA -->
+        <section class="seccion galeria" id="galeria" style="--fondo: url('img/fondo-nivel4.jpg')">
+            <p class="antetitulo centrado">Capturas del juego</p>
+            <h2 class="centrado">Galería</h2>
+            <div class="mosaico">
+                <button type="button" class="foto ancha" data-pie="El menú principal"><img src="img/menu.jpg" alt="El menú principal" loading="lazy"></button>
+                <button type="button" class="foto" data-pie="Habitación 4 · «¡Una silueta, frente a la ventana!»"><img src="img/nivel4-silueta.jpg" alt="La silueta frente a la ventana del cuarto de los juguetes" loading="lazy"></button>
+                <button type="button" class="foto" data-pie="Habitación 5 · ¡Atrapado!"><img src="img/nivel5-captura.jpg" alt="El cómplice, capturado, en el suelo" loading="lazy"></button>
+                <button type="button" class="foto" data-pie="Las seis habitaciones de la mansión"><img src="img/menu-de-niveles.jpg" alt="El menú de habitaciones" loading="lazy"></button>
+                <button type="button" class="foto" data-pie="El expediente de la mansión"><img src="img/libreta-nivel6.jpg" alt="El expediente con las pistas de todas las habitaciones" loading="lazy"></button>
+                <button type="button" class="foto" data-pie="Habitación 3 · La Puerta con Candado"><img src="img/nivel3-candado.jpg" alt="El polvo revela un camino bajo la linterna" loading="lazy"></button>
+                <button type="button" class="foto" data-pie="Habitación 2 · El Fantasma de la Cocina"><img src="img/nivel2-cocina.jpg" alt="La cocina a oscuras con las velas encendidas" loading="lazy"></button>
+                <button type="button" class="foto" data-pie="La deducción: elegir las pruebas"><img src="img/pruebas-nivel3.jpg" alt="Elegir las pruebas que respaldan la conclusión" loading="lazy"></button>
+                <button type="button" class="foto" data-pie="El informe final"><img src="img/informe-nivel6.jpg" alt="El informe de la última habitación: caso cerrado" loading="lazy"></button>
+            </div>
+        </section>
+
+        <!-- FICHA TÉCNICA Y CONTROLES -->
+        <section class="seccion ficha" id="ficha" style="--fondo: url('img/fondo-nivel6.jpg')">
+            <div class="datos">
+                <p class="antetitulo">Ficha técnica</p>
+                <h2>Sin instalar nada</h2>
+                <dl>
+                    <div><dt>Género</dt><dd>Investigación y deducción en 2.5D, con presentación de novela visual</dd></div>
+                    <div><dt>Plataforma</dt><dd>Navegador de escritorio, con teclado y ratón</dd></div>
+                    <div><dt>Motor</dt><dd>Phaser 3 · JavaScript con módulos, sin compilar</dd></div>
+                    <div><dt>Duración</dt><dd>Seis habitaciones, de la puerta de entrada al despacho del viejo Flieder</dd></div>
+                    <div><dt>Progreso</dt><dd>Se guarda en el navegador; cada habitación resuelta abre la siguiente</dd></div>
+                    <div><dt>Calidad</dt><dd>530 pruebas automáticas y un revisor de pantallas integrado</dd></div>
+                </dl>
+            </div>
+            <div class="controles">
+                <h3>Controles</h3>
+                <table>
+                    <tbody>
+                        <tr><td><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> o flechas</td><td>Caminar</td></tr>
+                        <tr><td>Ratón</td><td>Apuntar la linterna</td></tr>
+                        <tr><td><kbd>E</kbd></td><td>Usar algo · continuar un texto</td></tr>
+                        <tr><td><kbd>Tab</kbd> o <kbd>I</kbd></td><td>Abrir la libreta</td></tr>
+                        <tr><td><kbd>Esc</kbd></td><td>Pausa</td></tr>
+                        <tr><td><kbd>M</kbd></td><td>Silenciar la música</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- LLAMADA FINAL -->
+        <section class="final">
+            <div class="final-fondo" aria-hidden="true"></div>
+            <div class="final-texto">
+                <h2>La mansión te espera</h2>
+                <p>Trae la linterna. Deja los miedos en la puerta.</p>
+                <div class="acciones centradas">
+                    <a class="boton" href="https://2026b-sof-jueg-gr3.github.io/ramon-donoban-jueg-gr3/">Jugar ahora</a>
+                    <a class="boton boton-hueco" href="https://github.com/2026B-Sof-Jueg-Gr3/ramon-donoban-jueg-gr3" target="_blank" rel="noopener">Ver el código</a>
+                </div>
+                <p class="aviso-escritorio">Se juega en computadora, con teclado y ratón.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="pie">
+        <p><span class="marca">SILAS VANE</span> · El Misterio de la Mansión</p>
+        <p>Un juego de DonobanR · 2026</p>
+    </footer>
+
+    <dialog class="visor" id="visor" aria-label="Captura ampliada">
+        <button type="button" class="cerrar" aria-label="Cerrar">×</button>
+        <img alt="">
+        <p class="visor-pie"></p>
+    </dialog>
+
+    <script src="landing.js" defer></script>
+</body>
+</html>
